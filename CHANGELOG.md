@@ -288,3 +288,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improve the `CsvUploader` auto-upload flow so a newly parsed file is emitted only once and replacement files trigger a fresh upload
 - Refine the Enedis parser output and timezone handling for the pricing template import paths
 - Update parser tests to reflect the simplified Enedis payload structure
+
+## [2.2.4] - 2026-12-08
+
+### Added
+
+- New `ExcelDownload` component: builds a styled .xlsx file in the browser from a JSON content, with ExcelJS loaded only when the first file is requested
+- Test notebook for `ExcelDownload`
