@@ -20,6 +20,8 @@ export type SheetData = {
 export type ExcelData = {
   /** File name, without the `.xlsx` extension */
   filename: string;
+  /** Optional title displayed after the logo in every sheet's banner */
+  title?: string;
   /** One styled sheet per table */
   sheets: SheetData[];
 };
