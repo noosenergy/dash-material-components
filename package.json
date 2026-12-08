@@ -48,6 +48,7 @@
     "@uiw/react-codemirror": "^4.23.13",
     "codemirror": "^6.0.2",
     "date-fns": "^2.25.0",
+    "exceljs": "^4.4.0",
     "papaparse": "^5.5.3"
   },
   "devDependencies": {
