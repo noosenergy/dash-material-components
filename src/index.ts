@@ -22,6 +22,7 @@ import CsvUploader from './components/inputs/CsvUploader';
 // Display components: component state managed by Dash renderer
 import Alert from './components/display/Alert';
 import Box from './components/display/Box';
+import ExcelDownload from './components/display/ExcelDownload';
 import Table from './components/display/Table';
 import Typography from './components/display/Typography';
 
@@ -47,6 +48,7 @@ export {
   // Display
   Alert,
   Box,
+  ExcelDownload,
   Table,
   Typography
 };

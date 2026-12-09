@@ -74,6 +74,11 @@ module.exports = function (env, argv) {
           exclude: /node_modules/
         },
         {
+          // Images are inlined as data URIs, in the chunk that imports them
+          test: /\.png$/,
+          type: 'asset/inline'
+        },
+        {
           test: /\.css$/,
           use: [
             {
